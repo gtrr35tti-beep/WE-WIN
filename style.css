@@ -1,0 +1,137 @@
+body {
+    font-family: 'Sarabun', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+}
+
+h1, h2, h3 {
+    color: #005A9C;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.question-block {
+    margin-bottom: 25px;
+    border-left: 4px solid #005A9C;
+    padding-left: 15px;
+}
+
+.question {
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+/* ปรับปุ่ม radio ให้แสดงและสวยขึ้น */
+input[type="radio"] {
+    margin-right: 8px;
+    accent-color: #005A9C; /* สีปุ่มตรงกับธีม */
+    transform: scale(1.2); /* ขยายปุ่ม */
+    vertical-align: middle;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    background-color: #eef5f9;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+    border: 1px solid #eef5f9;
+}
+
+label:hover {
+    background-color: #d1e3f0;
+}
+
+input[type="radio"]:checked + label {
+    background-color: #c1d9eb;
+    border-color: #005A9C;
+}
+
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: 'Sarabun', sans-serif;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background-color: #218838;
+}
+
+.result-hidden {
+    display: none;
+}
+
+#result-container {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid #eee;
+}
+
+.result-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.chart-container {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    margin: auto;
+}
+
+.allocation-container {
+    flex: 1.5;
+    min-width: 300px;
+}
+
+#asset-list {
+    list-style: none;
+    padding: 0;
+}
+
+#asset-list li {
+    font-size: 1.1em;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#asset-list li span {
+    font-weight: bold;
+}
